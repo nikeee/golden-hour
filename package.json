@@ -13,7 +13,7 @@
     "locations:import": "node scripts/import-geonames-locations.mjs"
   },
   "dependencies": {
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "suncalc": "^2.1.4"
   },
   "allowScripts": {
